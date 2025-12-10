@@ -1,2 +1,7 @@
 test content
 hello
+<<<<<<< HEAD
+=======
+new edit
+new line added
+>>>>>>> feature.branch
